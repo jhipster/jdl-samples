@@ -58,6 +58,6 @@ relationship ManyToOne {
   Points{user(login)} to User with builtInEntity
 }
 
-paginate BloodPressure, Weight with infinite-scroll
-paginate Points with pagination
+pagination BloodPressure, Weight with infinite-scroll
+pagination Points with pagination
 

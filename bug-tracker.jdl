@@ -78,4 +78,4 @@ entity Comment {
   text String
 }
 
-paginate Ticket with pagination
+pagination Ticket with pagination

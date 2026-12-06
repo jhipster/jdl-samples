@@ -81,4 +81,4 @@ relationship OneToMany {
 }
 
 service * with serviceClass
-paginate Product, CustomerDetails, ProductCategory with pagination
+pagination Product, CustomerDetails, ProductCategory with pagination

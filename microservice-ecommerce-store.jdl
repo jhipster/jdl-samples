@@ -125,7 +125,7 @@ relationship OneToMany {
 }
 
 service Product, ProductCategory, Customer, ProductOrder, OrderItem with serviceClass
-paginate Product, Customer, ProductOrder, OrderItem with pagination
+pagination Product, Customer, ProductOrder, OrderItem with pagination
 
 /* Entities for Invoice microservice */
 entity Invoice {
@@ -157,7 +157,7 @@ relationship OneToMany {
 }
 
 service Invoice, Shipment with serviceClass
-paginate Invoice, Shipment with pagination
+pagination Invoice, Shipment with pagination
 microservice Invoice, Shipment with invoice
 
 /* Entities for notification microservice */
