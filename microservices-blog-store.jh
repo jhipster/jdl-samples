@@ -78,8 +78,8 @@ relationship ManyToMany {
   Post{tag(name)} to Tag{post}
 }
 
-paginate Post, Tag with infinite-scroll
-paginate Product with pagination
+pagination Post, Tag with infinite-scroll
+pagination Product with pagination
 
 microservice Product with store
 microservice Blog, Post, Tag with blog

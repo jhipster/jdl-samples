@@ -106,8 +106,8 @@ relationship OneToOne {
 }
 
 // Set pagination options
-paginate JobHistory, Employee with infinite-scroll
-paginate Job with pagination
+pagination JobHistory, Employee with infinite-scroll
+pagination Job with pagination
 
 // Use Data Transfert Objects (DTO)
 // dto * with mapstruct

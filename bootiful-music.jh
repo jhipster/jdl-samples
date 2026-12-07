@@ -35,4 +35,4 @@ relationship OneToMany {
 	Album{track(name)} to Track{album(name)}
 }
 
-paginate Artist, Genre, Track, Album with pagination
+pagination Artist, Genre, Track, Album with pagination

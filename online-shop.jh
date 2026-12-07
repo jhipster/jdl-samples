@@ -64,8 +64,8 @@ relationship ManyToMany {
 	Category{product(title)} to Product{category}
 }
 
-paginate Customer, Product, Category with pagination
-paginate Address with pagination
-paginate Product with infinite-scroll
+pagination Customer, Product, Category with pagination
+pagination Address with pagination
+pagination Product with infinite-scroll
 
 service Category with serviceClass

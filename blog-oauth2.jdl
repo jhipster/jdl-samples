@@ -37,4 +37,4 @@ relationship ManyToMany {
   Post{tag(name)} to Tag{entry}
 }
 
-paginate Post, Tag with infinite-scroll
+pagination Post, Tag with infinite-scroll
